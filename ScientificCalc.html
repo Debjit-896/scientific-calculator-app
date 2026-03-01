@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="ScientificCalc.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+    <title>Scientific Calculator</title>
+</head>
+<body>
+    <div class="container">
+        <div class="input-box">
+            <div class="toggle-scin-btn" id="scin-toggle">
+                <i class="fa-solid fa-chevron-right" id="right-arrow"></i>
+                <i class="fa-solid fa-chevron-left" id="left-arrow" style="display:none;"></i>
+            </div>
+            <div class="toggle-btn">
+                <i class="fa-regular fa-sun" id="light-mode-btn"></i>
+                <i class="fa-regular fa-moon" id="dark-mode-btn" style="display:none;"></i>
+            </div>
+            <input type="text" class="user-input" placeholder="0" readonly>
+            <h3 class="result">0</h3>
+        </div>
+        <div class="buttons">
+            <button id="all-clear-btn">AC</button>
+            <button class="btn-opr" data-val="(">(</button>
+            <button class="btn-opr" data-val=")">)</button>
+            <button class="btn-opr" data-val="%">%</button>
+            <button class="btn-opr" data-val="/">/</button>
+            <button class="btn" data-val="7">7</button>
+            <button class="btn" data-val="8">8</button>
+            <button class="btn" data-val="9">9</button>
+            <button class="btn-opr" data-val="*">x</button>
+            <button class="btn" data-val="4">4</button>
+            <button class="btn" data-val="5">5</button>
+            <button class="btn" data-val="6">6</button>
+            <button class="btn-opr" data-val="-">-</button>
+            <button class="btn" data-val="1">1</button>
+            <button class="btn" data-val="2">2</button>
+            <button class="btn" data-val="3">3</button>
+            <button class="btn-opr" data-val="+">+</button>
+            <button class="btn" data-val="0">0</button>
+            <button class="btn" data-val=".">•</button>
+            <button id="delete-btn"><i class="fa-solid fa-delete-left"></i></button>
+            <button class="btn-eql">=</button>
+        </div>
+        <div class="scintific-btns" id="scientific-panel">
+            <button class="scific-btn" data-func="sin">sin</button>
+            <button class="scific-btn" data-func="cos">cos</button>
+            <button class="scific-btn" data-func="tan">tan</button>
+            <button class="scific-btn" data-func="fact">x!</button>
+            <button class="scific-btn" data-func="pi">π</button>
+            <button class="scific-btn" data-func="log">log</button>
+            <button class="scific-btn" data-func="sqrt">√</button>
+            <button class="scific-btn" data-func="e">e</button>
+            <button class="scific-btn" data-val="**">x<sup>y</sup></button>
+        </div>
+    </div>
+    <script src="ScientificCalc.js"></script>
+</body>
+<script src="ScientificCalc.js"></script>
+</html>
